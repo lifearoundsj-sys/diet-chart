@@ -108,7 +108,7 @@ function SummaryCard({ nutrient, total, goal }) {
       {hasGoal ? (
         <dl>
           <div>
-            <dt>Goal</dt>
+            <dt>Goal.</dt>
             <dd>
               {fmt(goal)} {nutrient.unit}
             </dd>
